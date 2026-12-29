@@ -4,6 +4,11 @@ rgs = {
     name     = "rg-nextops"
     location = "centralindia"
   }
+    rg2 = {
+    name     = "rg-nextops2"
+    location = "centralindia"
+  }
+
 
 }
 
